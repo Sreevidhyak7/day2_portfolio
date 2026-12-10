@@ -1,2 +1,2 @@
-'UST Trainee Project - production-ready CLI'
+#'UST Trainee Project'
 #2
