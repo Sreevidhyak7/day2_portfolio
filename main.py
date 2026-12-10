@@ -1,2 +1,2 @@
-'UST Trainee Project - production-ready CLI'
+print("UST Trainee Project - production-ready CLI")
 #2
