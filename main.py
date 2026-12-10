@@ -1,2 +1,1 @@
-#'UST Trainee Project'
-#2
+print("hello")
